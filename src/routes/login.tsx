@@ -91,29 +91,23 @@ function LoginPage() {
   //   if (result.redirected) return;
   //   navigate({ to: "/home" });
   // };
+  
   const onGoogle = async () => {
-  setBusy(true);
+    setBusy(true);
 
-  const { data, error } = await supabase.auth.signInWithOAuth({
-    provider: "google",
-    options: {
-      redirectTo: "com.echobeat.music://auth-callback",
-      skipBrowserRedirect: true,
-    },
-  });
-
-  if (error) {
-    setBusy(false);
-    toast.error(error.message);
-    return;
-  }
-
-  if (data?.url) {
-    await Browser.open({
-      url: data.url,
+    const { error } = await supabase.auth.signInWithOAuth({
+      provider: "google",
+      options: {
+        redirectTo: `${window.location.origin}/home`,
+      },
     });
-  }
-};
+
+    if (error) {
+      setBusy(false);
+      toast.error(error.message);
+    }
+  };
+
 
   return (
     <div className="min-h-screen bg-background flex items-center justify-center p-4 relative overflow-hidden">
