@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-bzQ4Vb5N.js";import{t}from"./simple-crud-DmhsPAiN.js";var n=e(),r=()=>(0,n.jsx)(t,{table:`moods`,title:`Moods`,displayKey:`name`,fields:[{key:`name`,label:`Name`,required:!0},{key:`slug`,label:`slug`,autoSlugFrom:`name`}]});export{r as component};

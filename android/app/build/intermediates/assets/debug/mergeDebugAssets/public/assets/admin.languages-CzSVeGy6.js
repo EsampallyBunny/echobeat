@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-bzQ4Vb5N.js";import{t}from"./simple-crud-DmhsPAiN.js";var n=e(),r=()=>(0,n.jsx)(t,{table:`languages`,title:`Languages`,displayKey:`name`,fields:[{key:`name`,label:`Name`,required:!0},{key:`code`,label:`Code (e.g. en, hi)`,required:!0}]});export{r as component};

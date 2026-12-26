@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-bzQ4Vb5N.js";import{o as t}from"./index-DIppHMkQ.js";var n=e(),r=()=>(0,n.jsx)(t,{children:(0,n.jsx)(`div`,{className:`p-8`,children:`Album not found.`})});export{r as notFoundComponent};

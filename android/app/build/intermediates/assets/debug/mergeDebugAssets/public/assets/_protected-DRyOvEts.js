@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-bzQ4Vb5N.js";import{J as t,W as n,q as r}from"./index-DIppHMkQ.js";var i=e();function a(){let{user:e,loading:a}=n();return a?null:e?(0,i.jsx)(r,{}):(0,i.jsx)(t,{to:`/login`,replace:!0})}export{a as component};

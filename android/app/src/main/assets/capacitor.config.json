@@ -1,0 +1,9 @@
+{
+	"appId": "com.echobeat.music",
+	"appName": "EchoBeat",
+	"webDir": ".output/public",
+	"server": {
+		"url": "https://echo-beat.echo-beat.workers.dev/",
+		"cleartext": false
+	}
+}
